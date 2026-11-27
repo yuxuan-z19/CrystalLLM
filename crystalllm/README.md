@@ -4,7 +4,7 @@
 
 ```bash
 cd /path/to/crystalllm
-pip install .
+pip install -e .
 
 python -c "import crystalllm; print('success')"
 ```
@@ -15,5 +15,7 @@ python setup.py develop
 ```
 
 Build wheel package
+
 ```bash
 python setup.py bdist_wheel
+```
